@@ -2,4 +2,37 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding: 0;
+    margin: 0;
+}
+.links{
+    display: flex;
+    gap: 10px;
+}
+.logoHead{
+    /*color: white;*/
+}
+.decrImg{
+    display: flex;
+    gap: 15px;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    width: 180px;
+}
+.card img{
+    width: 180px;
+    height: 250px;
+    object-fit:cover;
+    border-radius: 8px;
+}
+.movies{
+    display: flex;
+    gap: 20px;
 }
