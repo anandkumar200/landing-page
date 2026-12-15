@@ -10,7 +10,8 @@
     gap: 10px;
 }
 .logoHead{
-    /*color: white;*/
+    font-size: 24px;
+    color: #F9FAF8;
 }
 .decrImg{
     display: flex;
@@ -35,4 +36,78 @@
 .movies{
     display: flex;
     gap: 20px;
+}
+.quote{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.author{
+    display: flex;
+    justify-content: flex-end;
+}
+.signBut{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    color: #F9FAF8;
+    margin: 80px 150px;
+    padding: 50px 100px;
+    border-radius: 10px;
+    align-items: center;
+}
+.sign h3, .sign p{
+    margin: 0;
+}
+.sign h3{
+    font-size: 24px;
+    font-weight: bold;
+}
+.signBut button{
+    background-color: transparent;
+    color: #F9FAF8;
+    border: 2px solid #F9FAF8;
+    border-radius: 8px;
+    padding: 8px 32px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+body{
+    font-family: Roboto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+footer{
+    text-align: center;
+    color: white;
+    padding: 36px 0;
+}
+.logo, .decrImg, footer{
+    background-color: #1F2937;
+}
+h1{
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+.pageDescr > p{
+    font-size: 18px;
+    color: #E5E7EB;
+}
+.pageDescr > button, .signBut{
+    background-color: #3882F6;
+}
+.container>h2{
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+}
+.qu{
+    background-color: #E5E7EB;
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;;
 }
